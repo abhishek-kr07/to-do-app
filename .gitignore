@@ -1,0 +1,4 @@
+out/
+tasks.dat
+*.class
+.DS_Store
